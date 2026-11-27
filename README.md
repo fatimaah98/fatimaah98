@@ -37,7 +37,7 @@ I specialize in the **Vue.js and Nuxt ecosystem**, with hands-on experience buil
 
 ## 🚀 Selected Projects
 
-### 🔹 [Portify](https://portify.ir) — SaaS Portfolio Builder
+### 🔹 [Portify] — SaaS Portfolio Builder
 
 A multi-tenant SaaS platform that helps professionals and businesses build their own personal portfolio and service websites.
 
